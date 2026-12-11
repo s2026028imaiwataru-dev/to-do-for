@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToDo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <img class="app-icon" src="image/notebook.svg" alt="メモ帳">
+      <h1>ToDo</h1>
+    </header>
+
+    <form id="todo-form" class="todo-form">
+  <label for="todo-input">やること</label>
+
+  <div class="form-row">
+    <input id="todo-input" type="text" maxlength="100" required>
+    <button type="submit">追加</button>
+  </div>
+
+  <label for="todo-deadline">期限</label>
+  <input id="todo-deadline" type="datetime-local">
+  <p class="form-help">期限を設定しないこともできます。</p>
+</form>
+
+    <section class="todo-section" aria-labelledby="todo-heading">
+      <div class="section-heading">
+        <h2 id="todo-heading">一覧</h2>
+      </div>
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty-message" class="empty-message">ToDoはありません。</p>
+    </section>
+    <footer>データはこのブラウザに保存されます。</footer>
+    <!-- 達成演出画面 -->
+<div id="celebration" class="celebration" hidden>
+  <div class="celebration-content">
+    <p id="celebration-rank"></p>
+    <h2 id="celebration-title">MISSION COMPLETE!</h2>
+    <p id="celebration-message"></p>
+    <button id="celebration-close" type="button">
+      閉じる
+    </button>
+  </div>
+</div>
+  </main>
+</body>
+</html>
